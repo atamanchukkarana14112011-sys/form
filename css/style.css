@@ -121,6 +121,13 @@ textarea {
 input, textarea, select {
     border: 1px solid #cccccc;
     border-radius: 3px;
+    transition: .5s;
+}
+
+input:focus, textarea:focus, select:focus, {
+    appearance: none;
+    box-shadow: 0 0 2.5px rgba(62,106,255,0.55);
+    border: 1px solid #3e6aff;
 }
 
 select {
